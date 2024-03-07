@@ -7,7 +7,6 @@ import com.google.zxing.Result;
 import com.google.zxing.client.j2se.BufferedImageLuminanceSource;
 import com.google.zxing.common.HybridBinarizer;
 import com.google.zxing.qrcode.QRCodeReader;
-import com.google.zxing.qrcode.QRCodeWriter;
 
 import javax.imageio.ImageIO;
 import java.io.IOException;
@@ -19,7 +18,7 @@ public class QRCodeDecoder {
 
         try {
             QRCodeReader qrCodeReader = new QRCodeReader();
-            Result result = new MultiFormatReader().decode(new BinaryBitmap(new HybridBinarizer(new BufferedImageLuminanceSource(ImageIO.read(filePath.toFile())))));
+
 
             System.out.println("Decoded result: "+result);
 
